@@ -43,3 +43,5 @@ Future client() async {
       .go();
 }
 ```
+
+For complete example, please take a look at [https://github.com/Jaguar-dart/client/blob/master/resty/example/interceptor.dart](https://github.com/Jaguar-dart/client/blob/master/resty/example/interceptor.dart).
